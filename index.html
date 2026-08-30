@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy policy for Family Fund, a private iOS app used by one family to track a relative's estate during probate.">
+<meta name="robots" content="noindex">
+<title>Privacy Policy — Family Fund</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #5c5c66;
+    --rule: #e2e2e8;
+    --panel: #f5f5f7;
+    --accent: #2a5db0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131316;
+      --fg: #e9e9ee;
+      --muted: #a0a0ab;
+      --rule: #33333c;
+      --panel: #1d1d22;
+      --accent: #7fa9f0;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 2rem 1.15rem 5rem;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    overflow-wrap: break-word;
+  }
+  main { max-width: 42rem; margin: 0 auto; }
+  h1 {
+    font-size: 1.9rem;
+    line-height: 1.2;
+    margin: 0 0 0.35rem;
+    letter-spacing: -0.02em;
+  }
+  h2 {
+    font-size: 1.28rem;
+    line-height: 1.3;
+    margin: 2.6rem 0 0.7rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+    letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 1.7rem 0 0.5rem;
+  }
+  p, ul, ol { margin: 0 0 1rem; }
+  ul { padding-left: 1.3rem; }
+  li { margin-bottom: 0.45rem; }
+  strong { font-weight: 600; }
+  a { color: var(--accent); }
+  .updated {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin: 0 0 2rem;
+  }
+  .lede {
+    background: var(--panel);
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+    margin: 0 0 1.5rem;
+  }
+  .lede p:last-child { margin-bottom: 0; }
+  .table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 0 0 1.2rem;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 26rem;
+    font-size: 0.96rem;
+  }
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.6rem 0.7rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  th {
+    font-weight: 600;
+    background: var(--panel);
+  }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Privacy Policy — Family Fund</h1>
+<p class="updated">Last updated: 30 August 2026</p>
+
+<div class="lede">
+<p>Family Fund is a private app built for one family. It is not a commercial product, it has no public sign-up, and it is distributed only through Apple's TestFlight to a small, known group of people.</p>
+</div>
+
+<h2>What this app is</h2>
+<p>Family Fund tracks the estate of a deceased relative while that estate is in probate: what the estate started with, the shared costs that come out of it before it is divided, what each of the five family members has drawn against their share, and the outstanding medical bills that make up one of those shared costs.</p>
+<p>Five named family members are seeded into the app ahead of time, and the only way to get access to the family's figures is to sign in and claim one of those five names.</p>
+<p>This policy describes what the app does with data. It is written to be checked against the code, not to sound reassuring.</p>
+
+<h2>Who is responsible</h2>
+<p>The app is built and run by one family member for the family's own use. There is no company behind it and no staff. Questions about this policy, or about your data, go to:</p>
+<p><strong><a href="mailto:sudodre@gmail.com">sudodre@gmail.com</a></strong></p>
+
+<h2>Sample mode — no data at all</h2>
+<p>The first screen offers "Explore with sample data". That session runs on an entirely invented estate — made-up people, made-up figures, made-up medical providers — held in memory only. While it is running, the app reads and writes nothing to the family's database. Anything you record in sample mode is gone when you quit the app.</p>
+<p>Sample mode exists so the app can be reviewed and demonstrated without anyone seeing the family's real records.</p>
+
+<h2>Signing in</h2>
+<p>The app offers one way to sign in: <strong>Sign in with Apple</strong>.</p>
+<p>Separately, the app signs you in <strong>anonymously</strong> when it first launches, so the screens work immediately. An anonymous session can read nothing. The database rules deny every collection to an anonymous account, and claiming a family member's name requires a real one.</p>
+<p>Sign in with Apple lets you hide your real email address. If you do, the app only ever sees Apple's relay address. That is fine — the app does not need your real one.</p>
+
+<h2>What is collected</h2>
+
+<h3>From your account</h3>
+<p>When you sign in, Apple gives the app whatever you allow it to share, and that is stored in a profile document belonging to your account:</p>
+<ul>
+  <li>Your Firebase account ID (a random string that identifies your sign-in)</li>
+  <li>Your name, if your sign-in provider supplies it (display name, first name, last name)</li>
+  <li>Your email address, if your sign-in provider supplies it</li>
+  <li>Your phone number, if your sign-in provider supplies it. The app has no phone sign-in and never asks for a number; this field is only ever filled in incidentally by the provider</li>
+  <li>A profile photo URL, if your sign-in provider supplies one. No screen in this version of the app lets you upload or view a profile photo, but the field exists in the data model and is stored</li>
+  <li>Account dates — when the account was created, when it last signed in — and which sign-in providers it uses</li>
+</ul>
+<p>You can only read and write your own profile document. Nobody else in the family can read it.</p>
+
+<h3>About the estate</h3>
+<p>This is what the app is for. It holds:</p>
+<ul>
+  <li>The estate's starting figure and the shared expenses recorded against it</li>
+  <li>Ledger entries: shared expenses, member draws, bill payments, and corrections. Each entry records an amount, a date, what kind of entry it is, and the ID of the member who recorded it</li>
+  <li>The five member records: a display name, a role (record keeper or member), whether the record has been claimed, and the account ID of whoever claimed it</li>
+  <li>The estate's outstanding medical bills, including the provider's name, the date of service, the amounts billed, adjusted and paid, the bill's status, and contact and account details for the provider</li>
+</ul>
+<p>Two things about this data are worth stating plainly.</p>
+<p><strong>It describes a deceased relative, not you.</strong> The financial figures are the estate's. The medical bills are the deceased relative's care — provider names, service dates and amounts. This is third-party information about someone who has died. It is not health information about any person using the app.</p>
+<p><strong>Every family member who has claimed a name can read all of it.</strong> There is no per-person partition. The ledger, the bills, the member list and the estate totals are shared. Only the family's designated record keepers can write entries; everyone else has read-only access. This is deliberate — the whole point of the app is that the family sees the same figures.</p>
+
+<h3>Usage and diagnostics</h3>
+<p>In the version distributed through TestFlight, two Google services run:</p>
+<ul>
+  <li><strong>Firebase Analytics</strong> — records which screens are opened and which actions are taken (for example, "opened the ledger", "signed in"). Because the app attaches your account details as analytics user properties when you sign in, this usage data is associated with your name, email and account ID.</li>
+  <li><strong>Firebase Crashlytics</strong> — records crashes: the stack trace, the device model and the OS version. Crash reports are not linked to a signed-in identity; the app never calls the function that would do so.</li>
+</ul>
+<p>Both services also receive standard device information: a per-vendor device identifier, device model, OS version, locale, and the app version. The per-vendor identifier is tied to the device, not to you, and resets when you delete every app from the same vendor.</p>
+<p>These exist so the developer can tell whether the app is working. Nothing more.</p>
+
+<h3>What is not collected</h3>
+<ul>
+  <li><strong>No location.</strong> The app does not use location services at all.</li>
+  <li><strong>No contacts.</strong> The app never reads your address book.</li>
+  <li><strong>No advertising identifier (IDFA), and no advertising SDKs.</strong> Nothing in the app reads the advertising identifier, and the app never shows a tracking permission prompt, because it has nothing to ask for.</li>
+  <li><strong>No payment information.</strong> The app records money as text in a ledger. It does not process payments and is connected to no payment provider.</li>
+  <li><strong>No push notifications</strong>, and therefore no push tokens.</li>
+  <li><strong>No health data about app users.</strong> The medical bills concern the deceased relative's care, as described above.</li>
+</ul>
+
+<h2>Tracking</h2>
+<p><strong>The app does not track you</strong>, in the sense Apple defines: your data is never linked with data from other companies' apps or websites for advertising, and is never sold or shared with a data broker. Firebase Analytics and Crashlytics are used only for this app's own diagnostics, for a group of five people. There are no advertising partners because there is no advertising.</p>
+
+<h2>Why the data is held</h2>
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>Data</th><th>Why</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Account ID, name, email, phone, photo URL</td>
+      <td>To sign you in, to keep you signed in, and to link your sign-in to the family member you claim so the app can show you your own figures</td>
+    </tr>
+    <tr>
+      <td>Estate ledger, members, bills</td>
+      <td>This is the record the app exists to keep. It is the family's own account of a probate estate</td>
+    </tr>
+    <tr>
+      <td>Analytics and crash data</td>
+      <td>To see whether the app works, and to find out why it broke</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<p>The lawful basis, where such a basis is required, is the legitimate interest of a family in keeping an accurate shared record of a relative's estate during probate, and the developer's legitimate interest in keeping the app functioning. Nobody is profiled, no automated decision is made about anyone, and nothing is used for marketing.</p>
+
+<h2>Who else sees this data</h2>
+<p><strong>Google, as the processor.</strong> All of the data lives in Google Firebase — Firebase Authentication for sign-in, Cloud Firestore for the estate records, and Firebase Analytics and Crashlytics for usage and crash reporting. Google hosts and processes this data on the developer's instructions. Google's own handling is covered by the Firebase and Google Cloud privacy terms.</p>
+<p><strong>Apple</strong>, to the extent that Sign in with Apple and TestFlight distribution involve Apple. Apple sees that you use the app because it distributes it; the app sends Apple no estate data.</p>
+<p><strong>The family.</strong> Every family member who has claimed a name can read the shared estate records, as described above.</p>
+<p><strong>Nobody else.</strong> The data is not sold, rented, licensed, or shared with any advertiser, data broker, analytics vendor other than Firebase, or any other third party. There is no Mixpanel, no ad network, no attribution SDK.</p>
+<p>If the estate's records are ever needed by a court, an executor, an attorney or a tax authority during probate, they may be produced for that purpose. That is a legal obligation of administering an estate, not a use of your personal data.</p>
+
+<h2>How long it is kept</h2>
+<p><strong>The ledger is permanent, by design.</strong> Ledger entries are append-only. They cannot be edited and cannot be deleted — not by a family member, not by a record keeper, and not by the developer through the app. The database rules refuse edits and deletions outright. A mistake is fixed by adding a correcting entry that reverses the original, so both stay readable. This is what makes the record trustworthy, and it means the ledger is not something anyone can ask to have removed.</p>
+<p>Bills and member records can be updated but cannot be deleted through the app, for the same reason: the estate's arithmetic depends on them.</p>
+<p><strong>Your account profile</strong> is kept while your account exists.</p>
+<p><strong>Analytics and crash data</strong> are kept for as long as Firebase retains them under the project's settings, and are removed from Firebase Analytics when a deletion request is made for that account.</p>
+<p>The app is expected to be used for as long as the estate is in probate and the family wants the record. There is no automatic expiry.</p>
+
+<h2>Deleting your account — and what deletion cannot do</h2>
+<p>Settings offers a delete-account option. Here is what it actually does and does not do, honestly:</p>
+<ul>
+  <li>It deletes your <strong>Firebase Authentication account</strong>, so that sign-in no longer works.</li>
+  <li>It deletes your <strong>user profile document</strong> — the name, email address and phone number your sign-in provider supplied. This is the only record the app allows anyone to delete, and you can only ever delete your own.</li>
+  <li>It does <strong>not</strong> delete anything about the estate. Ledger entries you recorded stay, because the ledger is append-only. Your name stays on the family member record it belongs to, because member records cannot be deleted — a member who never signs in still holds a share, and deleting them would change everyone else's figures.</li>
+  <li>The link between your old account and the member record is not automatically removed either. Unlinking a claimed member is done manually by the developer, outside the app.</li>
+</ul>
+<p>Deleting your account removes your profile automatically. Unlinking your name from the family member record is the part that still has to be done by hand — email <a href="mailto:sudodre@gmail.com">sudodre@gmail.com</a> and it will be done directly. What cannot be done is erasing the estate's own record, which is a shared family document about a deceased person's affairs, not personal data belonging to any one user.</p>
+
+<h2>Your rights</h2>
+<p>Depending on where you live, you may have rights to access, correct, or delete your personal data, to object to or restrict its processing, or to receive a copy of it. To exercise any of these, email <strong><a href="mailto:sudodre@gmail.com">sudodre@gmail.com</a></strong>. Because this is a five-person app run by one person, requests are handled directly and personally, normally within a few days.</p>
+<p>Two honest limits:</p>
+<ul>
+  <li>The append-only ledger and the member records cannot be erased, for the reasons given above.</li>
+  <li>The estate's records — including the deceased relative's medical bills — are not the personal data of the people using the app, so an app user's deletion request does not extend to them.</li>
+</ul>
+<p>You can also turn off analytics collection entirely by not using the app, or by asking for your analytics data to be deleted from the Firebase project.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children and is not offered to them. Access is limited to five named family members, chosen by the family. It is not offered to the public and no child is invited to use it, and the app collects nothing knowingly from anyone under 13 — or under 16 where that is the applicable age. If a child's data ever ended up in it by mistake, email the address above and it will be removed.</p>
+
+<h2>Security</h2>
+<p>Data is held in Google Firebase and transmitted over standard HTTPS. The app implements no cryptography of its own. Access to the estate's records is enforced by Firestore security rules on the server, not just by hiding buttons in the app: an anonymous account can read nothing, only a claimed family member can read the estate, only a record keeper can write, and nobody at all can edit or delete a ledger entry.</p>
+<p>No system is perfectly secure. The practical protection here is that the group is tiny, closed, and known.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the app changes what it collects, this policy will be updated and the "Last updated" date at the top will change. Because the app has five users who all know the developer, material changes will simply be told to them directly.</p>
+
+<h2>Contact</h2>
+<p><strong><a href="mailto:sudodre@gmail.com">sudodre@gmail.com</a></strong></p>
+
+<footer>
+  Family Fund — a private app for one family. Last updated 30 August 2026.
+</footer>
+
+</main>
+</body>
+</html>
