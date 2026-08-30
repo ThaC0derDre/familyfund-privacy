@@ -164,7 +164,7 @@
   <li><strong>Firebase Analytics</strong> — records which screens are opened and which actions are taken (for example, "opened the ledger", "signed in"). Because the app attaches your account details as analytics user properties when you sign in, this usage data is associated with your name, email and account ID.</li>
   <li><strong>Firebase Crashlytics</strong> — records crashes: the stack trace, the device model and the OS version. Crash reports are not linked to a signed-in identity; the app never calls the function that would do so.</li>
 </ul>
-<p>Both services also receive standard device information: a per-vendor device identifier, device model, OS version, locale, and the app version. The per-vendor identifier is tied to the device, not to you, and resets when you delete every app from the same vendor.</p>
+<p>The app itself sends no device identifier. It used to attach a block of device and locale details — including the per-vendor identifier — to every signed-in session, but that data was discarded unread by both services, so the code that produced it has been removed. Firebase still generates its own app-instance identifier for its own analytics, which is not the per-vendor identifier and is reset if you delete and reinstall the app.</p>
 <p>These exist so the developer can tell whether the app is working. Nothing more.</p>
 
 <h3>What is not collected</h3>
